@@ -1,0 +1,30 @@
+# Maven build directory
+/target/
+
+# Eclipse IDE files
+/.classpath
+/.project
+/.settings/
+
+# IntelliJ IDEA files
+/.idea/
+
+# VS Code files
+/.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Maven wrapper files
+/mvnw
+/mvnw.cmd
+/.mvn/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
