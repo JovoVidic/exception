@@ -1,30 +1,59 @@
-# Maven build directory
+##########################################################
+# Maven build artifacts
+##########################################################
+# Ignore compiled class files and build outputs
 /target/
 
-# Eclipse IDE files
-/.classpath
-/.project
-/.settings/
+# Ignore Maven local repository if used inside project
+.mvn/timing.properties
 
-# IntelliJ IDEA files
-/.idea/
+##########################################################
+# Maven Wrapper (KEEP THESE!)
+##########################################################
+# DO NOT ignore these, they ensure consistent Maven builds
+# /mvnw
+# /mvnw.cmd
+# /.mvn/
 
-# VS Code files
-/.vscode/
+##########################################################
+# IDE and editor specific files
+##########################################################
 
+# Eclipse IDE
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+##########################################################
 # OS-specific files
+##########################################################
+# macOS
 .DS_Store
+
+# Windows
 Thumbs.db
+Desktop.ini
 
-# Maven wrapper files
-/mvnw
-/mvnw.cmd
-/.mvn/
-
-# Logs
+##########################################################
+# Logs, temp, and backup files
+##########################################################
 *.log
-
-# Temporary files
 *.tmp
 *.bak
 *.swp
+*.swo
+
+##########################################################
+# Sensitive / generated files (optional)
+##########################################################
+# Environment files or secrets (if any)
+.env
+.env.*
